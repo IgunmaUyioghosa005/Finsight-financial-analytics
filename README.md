@@ -14,9 +14,9 @@ Revenue rose sharply from 2024 to 2025, but margins compressed and profit before
 
 | Group | Responsibility | Member |
 |---|---|---|
-| 1 | Data preparation and modelling | [Name] |
+| 1 | Data preparation and modelling | ODEWALE RACHAEL ABIMBOLA |
 | 2 | Data analysis and business intelligence | [Names] |
-| 3 | Dashboard, visualization and presentation | **[Your name]** |
+| 3 | Dashboard, visualization and presentation | IGUNMA UYIOGHOSA |
 
 **My role (Group 3):** I planned the dashboard layout, chose the visuals for each insight, built and formatted the report pages and slicers, and organised the presentation of the team's findings. [Adjust this to what you actually did.]
 
@@ -41,7 +41,7 @@ About 4,500 transactions from 1 January 2024 to 31 December 2025, in a star sche
 
 Source: [name the case study or course the dataset comes from].
 
-![Data model](screenshots/data_model.png)
+![Data model](data_model.png)
 
 ## Data preparation (Power Query)
 
