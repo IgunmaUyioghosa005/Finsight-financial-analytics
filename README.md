@@ -41,7 +41,7 @@ About 4,500 transactions from 1 January 2024 to 31 December 2025, in a star sche
 
 Source: (Data Analytics_Project FinSight_Financial_).
 
-![Data model](data_model (2).png)
+![Data model](data_model.png)
 
 ## Data preparation (Power Query)
 
