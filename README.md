@@ -18,7 +18,7 @@ Revenue rose sharply from 2024 to 2025, but margins compressed and profit before
 | 2 | Data analysis and business intelligence | [Names] |
 | 3 | Dashboard, visualization and presentation | IGUNMA UYIOGHOSA |
 
-**My role (Group 3):** I planned the dashboard layout, chose the visuals for each insight, built and formatted the report pages and slicers, and organised the presentation of the team's findings. [Adjust this to what you actually did.]
+**Group 60:** We planned the data preparation, modelling, dashboard layout, data analysis, business intelligence of the business, chose the visuals for each insight, built and formatted the report pages and slicers, and organised the presentation of the team's findings.
 
 ## Tools used
 
@@ -39,9 +39,9 @@ About 4,500 transactions from 1 January 2024 to 31 December 2025, in a star sche
 - **Dimensions:** `DimAccount`, `DimBranch`, `DimDepartment`, `DimCostCentre`
 - **Date table:** built in DAX and related to `TransactionDate`
 
-Source: [name the case study or course the dataset comes from].
+Source: (Data Analytics_Project FinSight_Financial_).
 
-![Data model](data_model.png)
+![Data model](data_model (2).png)
 
 ## Data preparation (Power Query)
 
@@ -63,13 +63,15 @@ Source: [name the case study or course the dataset comes from].
 ![Board](screenshots/02_board.png)
 
 **Profit & Loss**
-![Profit and Loss](screenshots/03_profit_and_loss.png)
+![P&L summary](screenshots/03a_profit_and_loss_summary.png)
+![P&L detail](screenshots/03b_profit_and_loss_detail.png)
 
 **Expense Drivers**
-![Expense Drivers](screenshots/04_expense_drivers.png)
+![Total cost](screenshots/04a_expense_drivers_total_cost.png)
+![Cost as % of revenue](screenshots/04b_expense_drivers_pct_revenue.png)
 
 **Branch and Department**
-![Branch and Department](screenshots/05_branch_and_department.png)
+![Branch and department](screenshots/05_branch_and_department.png)
 
 ## Key findings (₦ millions)
 
@@ -90,25 +92,23 @@ Source: [name the case study or course the dataset comes from].
 | Inbound freight | 78.5 | 223.4 | +185% |
 | Outbound delivery | 73.5 | 213.4 | +190% |
 
-- Product cost improved (finished goods fell from 65.2% to 58.7% of revenue). The margin was lost to import, duty and freight costs.
-- The cost increase sits in Facilities and Logistics, not Sales.
+- Product cost improved (finished goods fell from 65.2% to 58.7% of revenue). The margin was lost to import, duty and freight.
+- The increase sits in Facilities (+110%) and Logistics (+152%), while Sales was flat.
 - All 8 branches lost money in both years. Benin, Ibadan and Kano had zero or negative gross margins in 2025.
-- **Data note:** the case brief describes profit as "flat to declining", but the data shows a loss in both years.
+- **Data note:** the brief describes profit as "flat to declining", but the data shows a loss in both years.
 
 ## Recommendations
 
-1. **Cut energy cost.** Diesel rose from 12.5% to 23.3% of revenue. Prioritise Kano, Lagos Mainland and Port Harcourt.
-2. **Control landed and delivery cost.** Import plus inbound freight rose from 17.5% to 28.8% of revenue. Consolidate shipments, re-tender clearing agents and review FX cover.
-3. **Enforce gross-margin floors by branch.** Review pricing in Benin, Ibadan and Kano, and use Abuja as the benchmark.
+1. **Cut energy cost.** Diesel rose from 12.5% to 23.3% of revenue. Start with Kano, Lagos Mainland and Port Harcourt. Returning to the 2024 ratio is worth about ₦231M.
+2. **Control import and delivery cost.** Import plus inbound freight rose from 17.5% to 28.8% of revenue. Consolidate shipments, re-tender clearing agents and review FX cover. Restoring 2024 ratios is worth about ₦243M, plus about ₦101M on outbound delivery.
+3. **Set gross-margin floors by branch.** Review pricing in Benin, Ibadan and Kano, and use Abuja as the benchmark.
+
+Even with all four lines back at 2024 ratios, 2025 would still lose about ₦800M, so the base cost structure also needs review.
 
 ## Files
 
-- `GROUP_60_PROJECT.pbix`: the Power BI report
+- `FinSight_Financial_Analytics.pbix`: the Power BI report
 - `data/`: the source workbook
-- `docs/`: the management narrative
+- `docs/management_narrative.docx`: the one-page management narrative
 
-**Note:** the report reads the Excel file from a local path. To refresh it, go to **Transform data → Data source settings → Change source** and point it to your copy.
-
-## Author
-
-[Your name] | [LinkedIn or portfolio link]
+**Refreshing the data:** the report reads the Excel file from a local path. Go to **Transform data → Data source settings → Change source** and point it to your copy.
