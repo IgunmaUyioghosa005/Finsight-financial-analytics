@@ -41,7 +41,7 @@ About 4,500 transactions from 1 January 2024 to 31 December 2025, in a star sche
 
 Source: (Data Analytics_Project FinSight_Financial_).
 
-![Data model](data_model.png)
+![Data model](data_model.png.png)
 
 ## Data preparation (Power Query)
 
@@ -57,21 +57,21 @@ Source: (Data Analytics_Project FinSight_Financial_).
 ## Report pages
 
 **Overview**
-![Overview](screenshots/01_overview.png)
+![Overview](screenshot/01_overview.png)
 
 **Board**
-![Board](screenshots/02_board.png)
+![Board](screenshot/02_board.png)
 
 **Profit & Loss**
-![P&L summary](screenshots/03a_profit_and_loss_summary.png)
-![P&L detail](screenshots/03b_profit_and_loss_detail.png)
+![P&L summary](screenshot/03a_profit_and_loss_summary.png)
+![P&L detail](screenshot/03b_profit_and_loss_detail.png.png)
 
 **Expense Drivers**
-![Total cost](screenshots/04a_expense_drivers_total_cost.png)
-![Cost as % of revenue](screenshots/04b_expense_drivers_pct_revenue.png)
+![Total cost](screenshot/04a_expense_drivers_total_cost.png)
+![Cost as % of revenue](screenshot/04b_expense_drivers_pct_revenue.png.png)
 
 **Branch and Department**
-![Branch and department](screenshots/05_branch_and_department.png)
+![Branch and department](screenshot/05_branch_and_department.png)
 
 ## Key findings (₦ millions)
 
