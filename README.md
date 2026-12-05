@@ -107,6 +107,6 @@ Even with all four lines back at 2024 ratios, 2025 would still lose about ₦800
 
 - `FinSight_Financial_Analytics.pbix`: the Power BI report
 - `data/`: the source workbook
-- `docs/management_narrative.docx`: the one-page management narrative
+- `docs/management_narrative.docx`: management narrative
 
 **Refreshing the data:** the report reads the Excel file from a local path. Go to **Transform data → Data source settings → Change source** and point it to your copy.
