@@ -15,7 +15,7 @@ Revenue rose sharply from 2024 to 2025, but margins compressed and profit before
 | Group | Responsibility | Member |
 |---|---|---|
 | 1 | Data preparation and modelling | ODEWALE RACHAEL ABIMBOLA |
-| 2 | Data analysis and business intelligence | [Names] |
+| 2 | Data analysis and business intelligence | USMAN MOHAMMED ISHAQ |
 | 3 | Dashboard, visualization and presentation | IGUNMA UYIOGHOSA |
 
 **Group 60:** We planned the data preparation, modelling, dashboard layout, data analysis, business intelligence of the business, chose the visuals for each insight, built and formatted the report pages and slicers, and organised the presentation of the team's findings.
@@ -41,7 +41,7 @@ About 4,500 transactions from 1 January 2024 to 31 December 2025, in a star sche
 
 Source: (Data Analytics_Project FinSight_Financial_).
 
-![Data model](data_model.png.png)
+![Data model](data_model.png(2).png)
 
 ## Data preparation (Power Query)
 
@@ -57,10 +57,10 @@ Source: (Data Analytics_Project FinSight_Financial_).
 ## Report pages
 
 **Overview**
-![Overview](screenshot/01_overview.png)
+![Overview](screenshot/01_overview.png.png)
 
 **Board**
-![Board](screenshot/02_board.png)
+![Board](screenshot/02_board.png.png)
 
 **Profit & Loss**
 ![P&L summary](screenshot/03a_profit_and_loss_summary.png)
@@ -71,7 +71,7 @@ Source: (Data Analytics_Project FinSight_Financial_).
 ![Cost as % of revenue](screenshot/04b_expense_drivers_pct_revenue.png.png)
 
 **Branch and Department**
-![Branch and department](screenshot/05_branch_and_department.png)
+![Branch and department](screenshot/05_branch_and_department.png.png)
 
 ## Key findings (₦ millions)
 
